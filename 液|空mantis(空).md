@@ -3,3 +3,4 @@ mantis_user_profile_table
 mantis_project_file_table
 mantis_project_version_table
 mantis_sponsorship_table
+mantis_tag_table
