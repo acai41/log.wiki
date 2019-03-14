@@ -1,1 +1,2 @@
 mantis_user_print_pref_table
+mantis_user_profile_table
