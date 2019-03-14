@@ -2,5 +2,6 @@ mantis_user_table用户表
 mantis_user_pref_table
 mantis_tokens_table
 mantis_project_user_list_table 关联表
-mantis_project_table
+mantis_project_table 
+
 mantis_project_hierarchy_table
