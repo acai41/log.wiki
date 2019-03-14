@@ -5,3 +5,5 @@ mantis_project_version_table
 mantis_sponsorship_table
 mantis_tag_table
 mantis_plugins_graph_table
+mantis_bug_tag_table
+mantis_email_table
